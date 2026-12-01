@@ -8,22 +8,22 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/react": "^7.0.1",
-    "@astrojs/starlight": "^0.42.6",
-    "@tanstack/react-query": "^5.104.5",
-    "@tanstack/react-virtual": "^3.14.21",
+    "@astrojs/react": "^7.1.9",
+    "@astrojs/starlight": "^0.43.1",
+    "@tanstack/react-query": "^5.108.4",
+    "@tanstack/react-virtual": "^3.14.28",
     "astro": "^7.3.8",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-multiple-select-dropdown-lite": "link:..",
-    "react-window": "^2.3.4"
+    "react-window": "^2.5.4"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
     "@tailwindcss/vite": "^4.3.3",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.1",
     "@types/react-dom": "^19.3.0",
     "tailwindcss": "^4.3.3",
-    "typescript": "~6.0.3"
+    "typescript": "~7.0.2"
   }
 }
